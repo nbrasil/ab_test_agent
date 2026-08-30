@@ -1,0 +1,10 @@
+streamlit
+pandas
+langchain
+langgraph
+langchain-openai
+langchain-core
+python-dotenv
+pydantic
+gspread
+google-auth
