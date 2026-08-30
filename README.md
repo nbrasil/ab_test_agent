@@ -5,10 +5,7 @@ O projeto consiste em uma aplicação baseada em Inteligência Artificial que au
 
 ## 🎥 Demonstração do Projeto
 
-<div align="center">
-  <video src="DEMO.mp4" width="100%" controls="controls"></video>
-  <br>
-</div>
+Adicionei na raiz do projeto um vídeo de demonstração do agente rodando localmente e adicionando as análises ao Google Sheets: DEMO.mp4. 
 
 ## 🎯 Objetivo do Projeto
 
