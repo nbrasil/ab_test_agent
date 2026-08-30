@@ -1,12 +1,12 @@
 
-# 🚀 Agente de Growth AI-Native |]
+# 🚀 Agente de Growth AI-Native
 
 O projeto consiste em uma aplicação baseada em Inteligência Artificial que automatiza a análise de resultados de testes A/B de cashback e registra as decisões estratégicas de forma estruturada.
 
 ## 🎥 Demonstração do Projeto
 
 <div align="center">
-  <video src="DEMO.mov" width="100%" controls="controls"></video>
+  <video src="DEMO.mp4" width="100%" controls="controls"></video>
   <br>
 </div>
 
